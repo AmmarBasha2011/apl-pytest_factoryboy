@@ -1,20 +1,20 @@
 {
-  "name": "pytest_factoryboy",
-  "package": "pytest-factoryboy",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_factoryboy — مكتبة pytest_factoryboy للغة APL للغة APL",
-  "description": "مكتبة pytest_factoryboy للغة APL. كلمات عربية للغة APL تلف حزمة pytest_factoryboy.",
-  "entry": "pytest_factoryboy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-factoryboy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_factoryboy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_factoryboy"
+ "name": "pytest_factoryboy",
+ "package": "pytest-factoryboy",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_factoryboy للغة APL",
+ "description": "مكتبة pytest_factoryboy للغة APL. كلمات عربية للغة APL تلف حزمة pytest_factoryboy.",
+ "entry": "pytest_factoryboy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-factoryboy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_factoryboy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_factoryboy"
 }
